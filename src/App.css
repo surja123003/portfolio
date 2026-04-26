@@ -1,0 +1,182 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: #0b1220;
+  color: white;
+}
+
+/* HERO */
+.faang-hero {
+  text-align: center;
+  padding: 130px 20px;
+  position: relative;
+  background: radial-gradient(circle at top, #1e3a8a, #0b1220);
+  overflow: hidden;
+}
+
+.faang-hero::before {
+  content: "";
+  position: absolute;
+  width: 400px;
+  height: 400px;
+  background: #3b82f6;
+  filter: blur(150px);
+  opacity: 0.25;
+  top: 10%;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 0;
+  pointer-events: none;
+}
+
+.faang-hero * {
+  position: relative;
+  z-index: 1;
+}
+
+.badge {
+  display: inline-block;
+  padding: 8px 14px;
+  border-radius: 20px;
+  background: rgba(59,130,246,0.2);
+  border: 1px solid #3b82f6;
+  margin-bottom: 15px;
+}
+
+.name {
+  color: #3b82f6;
+}
+
+.typing {
+  font-size: 20px;
+  color: #cbd5e1;
+  min-height: 30px;
+}
+
+.subtitle {
+  max-width: 600px;
+  margin: 15px auto;
+  color: #94a3b8;
+}
+
+/* BUTTONS */
+.buttons {
+  margin-top: 25px;
+}
+
+.btn {
+  margin: 8px;
+  padding: 12px 18px;
+  border-radius: 10px;
+  display: inline-block;
+  text-decoration: none;
+  color: white;
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.1);
+  transition: 0.3s;
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+}
+
+.primary {
+  background: linear-gradient(135deg, #3b82f6, #2563eb);
+}
+
+/* SECTIONS */
+.section {
+  padding: 60px;
+  text-align: center;
+}
+
+/* GRID */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 15px;
+}
+
+.card {
+  padding: 15px;
+  background: rgba(255,255,255,0.05);
+  border-radius: 10px;
+}
+
+/* FILTER */
+.filter-bar {
+  margin-bottom: 20px;
+}
+
+.filter-btn {
+  margin: 6px;
+  padding: 10px 15px;
+  border-radius: 20px;
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.1);
+  color: white;
+  cursor: pointer;
+}
+
+.filter-btn.active {
+  background: #3b82f6;
+}
+
+/* PROJECTS */
+.project-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+}
+
+.project-card.premium {
+  width: 300px;
+  padding: 20px;
+  border-radius: 16px;
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.08);
+  position: relative;
+  transition: 0.3s;
+}
+
+.project-card.premium:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.4);
+}
+
+.tag {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  font-size: 12px;
+  padding: 5px 10px;
+  border-radius: 20px;
+}
+
+.backend { background: #ef4444; }
+.frontend { background: #22c55e; }
+.hardware { background: #f59e0b; }
+
+/* TWO COLUMN */
+.two-column {
+  display: flex;
+  gap: 20px;
+  padding: 60px;
+  flex-wrap: wrap;
+}
+
+.box {
+  flex: 1;
+  min-width: 280px;
+  padding: 25px;
+  background: rgba(255,255,255,0.05);
+  border-radius: 12px;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #0f172a;
+}
